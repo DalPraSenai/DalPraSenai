@@ -1,4 +1,4 @@
-# Olá, eu sou Daniel Dal Prá
+# Olá, eu sou Daniel Dal Pra
 
 Estudante do SENAI, focado em desenvolvimento web, UI, landing pages e testes de sistemas.
 
