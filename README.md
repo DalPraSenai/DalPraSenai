@@ -38,13 +38,4 @@ Gosto de transformar ideias simples em projetos que funcionam: páginas organiza
 | [Git-em-grupo-DLMN](https://github.com/DalPraSenai/Git-em-grupo-DLMN) | Trabalho em grupo para praticar Git, GitHub e colaboração. |
 
 ---
-
-## GitHub
-
-![Estatísticas do GitHub do Daniel](https://github-readme-stats.vercel.app/api?username=DalPraSenai&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DalPraSenai&layout=compact&theme=github_dark&hide_border=true)
-
----
-
 > First, make it work. Then, make it better.
