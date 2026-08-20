@@ -25,7 +25,7 @@ Gosto de transformar ideias simples em projetos que funcionam: páginas organiza
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
+![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white)
 ---
 
 ## Alguns projetos
