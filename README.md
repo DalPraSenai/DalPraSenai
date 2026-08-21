@@ -1,41 +1,41 @@
-# Olá, eu sou Daniel Dal Pra
+# Olá, eu sou Daniel Dal Pra 👋
 
-Estudante do SENAI, focado em desenvolvimento web, UI, landing pages e testes de sistemas.
+Desenvolvedor em início de carreira, unindo formação em Desenvolvimento de Sistemas no SENAI com experiência prática em tecnologia.
 
-Gosto de transformar ideias simples em projetos que funcionam: páginas organizadas, interfaces limpas, pequenos sistemas, automações e exercícios bem documentados.
+Gosto de transformar problemas reais em soluções simples e úteis. Tenho trabalhado com desenvolvimento web, automações, integrações, bots, testes de software e projetos com Arduino.
 
----
+## O que estou construindo
 
-## No que estou trabalhando
+- Automações e ferramentas comerciais com Python e JavaScript.
+- Aplicações web com interfaces organizadas e foco em usabilidade.
+- Projetos de monitoramento e IoT com Arduino.
+- Testes de software e práticas para tornar sistemas mais confiáveis.
+- Projetos próprios para aprender, experimentar e evoluir continuamente.
 
-- Estudando desenvolvimento de sistemas no SENAI.
-- Praticando front-end com HTML, CSS e JavaScript.
-- Aprendendo testes de sistemas e organização de projetos.
-- Criando ferramentas simples com Python para resolver problemas reais.
-- Mantendo meus repositórios como registro da minha evolução.
-
----
-
-## Stack que estou aprendendo
+## Tecnologias
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=C&logoColor=white)
----
 
-## Alguns projetos
+## Projetos em destaque
 
-| Projeto | O que é |
+| Projeto | Descrição |
 | --- | --- |
-| [freeCodeCamp](https://github.com/DalPraSenai/freeCodeCamp) | Exercícios e estudos de front-end, back-end e projetos de avaliação. |
-| [Teste-de-sistemas](https://github.com/DalPraSenai/Teste-de-sistemas) | Exercícios e configurações feitos em teste de sistemas. |
-| [csv-para-banco](https://github.com/DalPraSenai/csv-para-banco) | Ferramenta em Python para transformar arquivos CSV em banco SQLite. |
-| [Git-em-grupo-DLMN](https://github.com/DalPraSenai/Git-em-grupo-DLMN) | Trabalho em grupo para praticar Git, GitHub e colaboração. |
+| [Jarvis Sales Bot](https://github.com/DanielDalPra/jarvis-sales-bot) | Copiloto de vendas com IA, contexto comercial e dashboard operacional. |
+| [WhatsApp Sales Toolkit](https://github.com/DanielDalPra/whatsapp-sales-toolkit) | Pipeline de prospecção B2B com coleta de leads, outreach e reativação de contatos. |
+| [Zapit-cio Bot](https://github.com/DanielDalPra/Zapit-cio-Bot) | Automação de WhatsApp desenvolvida para execução local ou em VPS. |
+| [Monitoramento de bomba de esgoto](https://github.com/DanielDalPra/monitoramento-bomba-esgoto-arduino) | Projeto de automação e monitoramento com Arduino. |
+| [CSV para banco](https://github.com/DanielDalPra/csv-para-banco) | Ferramenta em Python para transformar arquivos CSV em banco SQLite. |
+| [Testes de sistemas](https://github.com/DanielDalPra/Teste-de-sistemas) | Exercícios e práticas de testes e configuração de sistemas. |
 
----
-> First, make it work. Then, make it better.
+## Minha trajetória
+
+Este perfil reúne projetos de estudo, trabalhos colaborativos e soluções que desenvolvi para situações reais. Cada repositório representa uma etapa da minha evolução — da base de desenvolvimento web e testes às automações e ferramentas que construo hoje.
+
+> Primeiro faça funcionar. Depois, faça melhor.
